@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reservations – Crunchy Munchy Cafe</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🍽️ Crunchy Munchy Cafe</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="reservation.html" class="active">Reservations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleNav()">☰</div>
+  </nav>
+
+  <section class="page-hero">
+    <h1>Book a Table</h1>
+    <p>Reserve your spot for a delightful dining experience</p>
+  </section>
+
+  <section class="reservation-section">
+    <div class="container">
+      <div class="reservation-wrapper">
+        <div class="reservation-form-box">
+          <h2>Make a Reservation</h2>
+          <div id="formMessage" class="form-message" style="display:none;"></div>
+          <form id="reservationForm" action="php/reservation.php" method="POST">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your Name" required/>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required/>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required/>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date *</label>
+                <input type="date" id="date" name="date" required/>
+              </div>
+              <div class="form-group">
+                <label for="time">Time *</label>
+                <input type="time" id="time" name="time" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="guests">Number of Guests *</label>
+              <select id="guests" name="guests" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5 People</option>
+                <option value="6+">6+ People</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Special Requests</label>
+              <textarea id="message" name="message" rows="3" placeholder="Any dietary requirements or special occasions?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Confirm Reservation</button>
+          </form>
+        </div>
+        <div class="reservation-info">
+          <h2>Opening Hours</h2>
+          <ul class="hours-list">
+            <li><span>Monday – Friday</span><span>11:00 AM – 10:00 PM</span></li>
+            <li><span>Saturday</span><span>10:00 AM – 11:00 PM</span></li>
+            <li><span>Sunday</span><span>10:00 AM – 09:00 PM</span></li>
+          </ul>
+          <h2 style="margin-top:24px;">Contact Us</h2>
+          <p>📞 +91 98765 43210</p>
+          <p>📧 info@crunchymunchy.com</p>
+          <p>📍 123 Food Street, Kumbakonam, Tamil Nadu</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Crunchy Munchy Cafe. All rights reserved.</p>
+    <p>📍 123 Food Street, Kumbakonam | 📞 +91 98765 43210</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+/* ── Reset & Base ────────────────────────────────────────────── */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #333; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ── Navbar ──────────────────────────────────────────────────── */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background: #1a1a2e;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+.logo { font-size: 1.3rem; font-weight: 700; letter-spacing: 0.5px; }
+.nav-links { display: flex; gap: 28px; }
+.nav-links a { font-size: 0.95rem; color: #ccc; transition: color 0.2s; }
+.nav-links a:hover, .nav-links a.active { color: #e8a838; }
+.hamburger { display: none; font-size: 1.5rem; cursor: pointer; }
+
+/* ── Buttons ─────────────────────────────────────────────────── */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+.btn-primary { background: #e8a838; color: #1a1a2e; }
+.btn-primary:hover { background: #d4952a; }
+.btn-secondary { background: transparent; color: white; border: 2px solid white; }
+.btn-secondary:hover { background: white; color: #1a1a2e; }
+.full-width { width: 100%; text-align: center; }
+
+/* ── Hero ────────────────────────────────────────────────────── */
+.hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+  color: white;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+.hero-content h1 { font-size: 3rem; margin-bottom: 16px; line-height: 1.2; }
+.hero-content p { font-size: 1.2rem; opacity: 0.85; margin-bottom: 32px; max-width: 600px; }
+.hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+/* ── Page Hero (inner pages) ─────────────────────────────────── */
+.page-hero {
+  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+.page-hero h1 { font-size: 2.2rem; }
+.page-hero p { opacity: 0.8; margin-top: 8px; }
+
+/* ── Container ───────────────────────────────────────────────── */
+.container { max-width: 1100px; margin: auto; padding: 0 20px; }
+
+/* ── Section Titles ──────────────────────────────────────────── */
+.section-title {
+  text-align: center;
+  font-size: 1.9rem;
+  color: #1a1a2e;
+  margin-bottom: 36px;
+  position: relative;
+}
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #e8a838;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* ── Features ────────────────────────────────────────────────── */
+.features { padding: 70px 0; background: #f8f8f8; }
+.features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.feature-card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  transition: transform 0.2s;
+}
+.feature-card:hover { transform: translateY(-4px); }
+.feature-card .icon { font-size: 2.4rem; display: block; margin-bottom: 12px; }
+.feature-card h3 { font-size: 1.05rem; margin-bottom: 8px; color: #1a1a2e; }
+.feature-card p { font-size: 0.88rem; color: #666; }
+
+/* ── Popular Dishes ──────────────────────────────────────────── */
+.popular { padding: 70px 0; }
+.dishes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-bottom: 36px; }
+.dish-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  text-align: center;
+  padding: 24px;
+  transition: transform 0.2s;
+}
+.dish-card:hover { transform: translateY(-4px); }
+.dish-img { font-size: 3rem; margin-bottom: 12px; }
+.dish-card h3 { font-size: 1rem; color: #1a1a2e; margin-bottom: 6px; }
+.dish-card p { font-size: 0.86rem; color: #666; margin-bottom: 10px; }
+.price { font-weight: 700; color: #e8a838; font-size: 1rem; }
+.center-btn { text-align: center; }
+
+/* ── Menu Section ────────────────────────────────────────────── */
+.menu-section { padding: 60px 0; }
+.filter-buttons { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 32px; }
+.filter-btn {
+  padding: 8px 20px;
+  border: 2px solid #e8a838;
+  background: white;
+  color: #e8a838;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.filter-btn.active, .filter-btn:hover { background: #e8a838; color: white; }
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.menu-card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  transition: transform 0.2s;
+}
+.menu-card:hover { transform: translateY(-3px); }
+.menu-emoji { font-size: 2.2rem; }
+.menu-info h3 { font-size: 0.95rem; color: #1a1a2e; margin-bottom: 4px; }
+.menu-info p { font-size: 0.83rem; color: #666; margin-bottom: 6px; }
+.veg-tag { font-size: 0.72rem; background: #e6f4ea; color: #2e7d32; padding: 1px 6px; border-radius: 10px; }
+.non-veg-tag { font-size: 0.72rem; background: #fce8e6; color: #c0392b; padding: 1px 6px; border-radius: 10px; }
+
+/* ── Reservation Section ─────────────────────────────────────── */
+.reservation-section { padding: 60px 0; background: #f8f8f8; }
+.reservation-wrapper { display: flex; gap: 40px; flex-wrap: wrap; }
+.reservation-form-box {
+  flex: 1.5;
+  background: white;
+  padding: 36px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  min-width: 300px;
+}
+.reservation-form-box h2, .reservation-info h2, .contact-form-box h2, .contact-info-box h2 {
+  font-size: 1.3rem;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+.reservation-info { flex: 1; min-width: 220px; }
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+.reservation-info p { font-size: 0.9rem; color: #555; margin: 6px 0; }
+
+/* ── Forms ───────────────────────────────────────────────────── */
+.form-group { margin-bottom: 16px; }
+.form-group label { display: block; font-size: 0.88rem; font-weight: 600; color: #444; margin-bottom: 5px; }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 0.93rem;
+  outline: none;
+  transition: border 0.2s;
+  font-family: inherit;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color: #e8a838; }
+.form-row { display: flex; gap: 16px; }
+.form-row .form-group { flex: 1; }
+.form-message { padding: 12px; border-radius: 7px; margin-bottom: 16px; font-size: 0.9rem; }
+.form-message.success { background: #e6f4ea; color: #2e7d32; }
+.form-message.error { background: #fce8e6; color: #c0392b; }
+
+/* ── Contact Section ─────────────────────────────────────────── */
+.contact-section { padding: 60px 0; }
+.contact-wrapper { display: flex; gap: 40px; flex-wrap: wrap; }
+.contact-form-box {
+  flex: 1.5;
+  background: white;
+  padding: 36px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  min-width: 300px;
+}
+.contact-info-box { flex: 1; min-width: 220px; }
+.info-item { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 20px; }
+.info-icon { font-size: 1.3rem; }
+.info-item p { font-size: 0.9rem; color: #555; }
+
+/* ── Footer ──────────────────────────────────────────────────── */
+.footer {
+  background: #1a1a2e;
+  color: #ccc;
+  text-align: center;
+  padding: 24px 20px;
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .nav-links { display: none; flex-direction: column; background: #1a1a2e; position: absolute; top: 64px; left: 0; right: 0; padding: 16px 40px; gap: 16px; }
+  .nav-links.open { display: flex; }
+  .hamburger { display: block; }
+  .hero-content h1 { font-size: 2rem; }
+  .navbar { padding: 14px 20px; }
+  .reservation-wrapper, .contact-wrapper { flex-direction: column; }
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu – Crunchy Munchy Cafe</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🍽️ Crunchy Munchy Cafe</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="reservation.html">Reservations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleNav()">☰</div>
+  </nav>
+
+  <section class="page-hero">
+    <h1>Our Menu</h1>
+    <p>Freshly prepared dishes for every taste</p>
+  </section>
+
+  <section class="menu-section">
+    <div class="container">
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" onclick="filterMenu('all')">All</button>
+        <button class="filter-btn" onclick="filterMenu('starters')">Starters</button>
+        <button class="filter-btn" onclick="filterMenu('mains')">Main Course</button>
+        <button class="filter-btn" onclick="filterMenu('desserts')">Desserts</button>
+        <button class="filter-btn" onclick="filterMenu('drinks')">Drinks</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menuGrid">
+        <!-- Starters -->
+        <div class="menu-card" data-category="starters">
+          <div class="menu-emoji">🥟</div>
+          <div class="menu-info">
+            <h3>Veg Momos <span class="veg-tag">🟢 Veg</span></h3>
+            <p>Steamed dumplings filled with spiced vegetables.</p>
+            <span class="price">₹80</span>
+          </div>
+        </div>
+        <div class="menu-card" data-category="starters">
+          <div class="menu-emoji">🍗</div>
+          <div class="menu-info">
+            <h3>Chicken Wings <span class="non-veg-tag">🔴 Non-Veg</span></h3>
+            <p>Crispy wings tossed in tangy BBQ sauce.</p>
+            <span class="price">₹150</span>
+          </div>
+        </div>
+        <div class="menu-card" data-category="starters">
+          <div class="menu-emoji">🧅</div>
+          <div class="menu-info">
+            <h3>Onion Rings <span class="veg-tag">🟢 Veg</span></h3>
+            <p>Golden, crispy rings served with dip.</p>
+            <span class="price">₹70</span>
+          </div>
+        </div>
+
+        <!-- Main Course -->
+        <div class="menu-card" data-category="mains">
+          <div class="menu-emoji">🍛</div>
+          <div class="menu-info">
+            <h3>Butter Chicken <span class="non-veg-tag">🔴 Non-Veg</span></h3>
+            <p>Tender chicken in rich, creamy tomato gravy.</p>
+            <span class="price">₹180</span>
+          </div>
+        </div>
+        <div class="menu-card" data-category="mains">
+          <div class="menu-emoji">🍕</div>
+          <div class="menu-info">
+            <h3>Margherita Pizza <span class="veg-tag">🟢 Veg</span></h3>
+            <p>Classic Italian with mozzarella and fresh basil.</p>
+            <span class="price">₹220</span>
+          </div>
+        </div>
+        <div class="menu-card" data-category="mains">
+          <div class="menu-emoji">🥗</div>
+          <div class="menu-info">
+            <h3>Garden Salad <span class="veg-tag">🟢 Veg</span></h3>
+            <p>Crispy greens, tomatoes, and house dressing.</p>
+            <span class="price">₹120</span>
+          </div>
+        </div>
+        <div class="menu-card" data-category="mains">
+          <div class="menu-emoji">🍜</div>
+          <div class="menu-info">
+            <h3>Veg Noodles <span class="veg-tag">🟢 Veg</span></h3>
+            <p>Stir-fried noodles with seasonal vegetables.</p>
+            <span class="price">₹130</span>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-card" data-category="desserts">
+          <div class="menu-emoji">🍮</div>
+          <div class="menu-info">
+            <h3>Caramel Custard <span class="veg-tag">🟢 Veg</span></h3>
+            <p>Silky smooth custard with golden caramel.</p>
+            <span class="price">₹90</span>
+          </div>
+        </div>
+        <div class="menu-card" data-category="desserts">
+          <div class="menu-emoji">🍫</div>
+          <div class="menu-info">
+            <h3>Chocolate Brownie <span class="veg-tag">🟢 Veg</span></h3>
+            <p>Warm fudgy brownie with vanilla ice cream.</p>
+            <span class="price">₹110</span>
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-emoji">🥤</div>
+          <div class="menu-info">
+            <h3>Fresh Lime Soda <span class="veg-tag">🟢 Veg</span></h3>
+            <p>Refreshing lime with a hint of mint.</p>
+            <span class="price">₹60</span>
+          </div>
+        </div>
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-emoji">🧋</div>
+          <div class="menu-info">
+            <h3>Mango Lassi <span class="veg-tag">🟢 Veg</span></h3>
+            <p>Thick, creamy mango yogurt drink.</p>
+            <span class="price">₹80</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Crunchy Munchy Cafe. All rights reserved.</p>
+    <p>📍 123 Food Street, Kumbakonam | 📞 +91 98765 43210</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
